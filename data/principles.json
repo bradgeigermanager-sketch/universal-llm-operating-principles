@@ -1,0 +1,20 @@
+{
+  "library_id": "universal-llm-operating-principles",
+  "schema_version": "0.1.0",
+  "canonical_baseline": {
+    "identifier_range": [
+      1,
+      100
+    ],
+    "count": 100,
+    "status": "established",
+    "source_text_status": "awaiting_exact_source_import",
+    "note": "The source text is not included in this bootstrap. Do not synthesize or infer individual principle statements."
+  },
+  "principles": [],
+  "integrity": {
+    "preserve_identifiers": true,
+    "renumbering_permitted": false,
+    "proposals_are_canonical": false
+  }
+}
