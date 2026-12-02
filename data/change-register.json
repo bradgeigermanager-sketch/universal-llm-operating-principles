@@ -1,0 +1,201 @@
+{
+  "register_version": "0.1.0",
+  "snapshot_date": "2026-12-01",
+  "decision_baseline": "No changes to canonical principles 1–100 approved in the latest retrieved review.",
+  "proposals": [
+    {
+      "id": "addition-102",
+      "change_type": "addition",
+      "proposed_principle_id": 102,
+      "status": "proposed",
+      "decision": "pending",
+      "note": "Candidate addition retained for review; exact proposal text must be imported from its source before evaluation."
+    },
+    {
+      "id": "addition-103",
+      "change_type": "addition",
+      "proposed_principle_id": 103,
+      "status": "proposed",
+      "decision": "pending",
+      "note": "Candidate addition retained for review; exact proposal text must be imported from its source before evaluation."
+    },
+    {
+      "id": "addition-104",
+      "change_type": "addition",
+      "proposed_principle_id": 104,
+      "status": "proposed",
+      "decision": "pending",
+      "note": "Candidate addition retained for review; exact proposal text must be imported from its source before evaluation."
+    },
+    {
+      "id": "addition-105",
+      "change_type": "addition",
+      "proposed_principle_id": 105,
+      "status": "proposed",
+      "decision": "pending",
+      "note": "Candidate addition retained for review; exact proposal text must be imported from its source before evaluation."
+    },
+    {
+      "id": "addition-107",
+      "change_type": "addition",
+      "proposed_principle_id": 107,
+      "status": "proposed",
+      "decision": "pending",
+      "note": "Candidate addition retained for review; exact proposal text must be imported from its source before evaluation."
+    },
+    {
+      "id": "addition-108",
+      "change_type": "addition",
+      "proposed_principle_id": 108,
+      "status": "proposed",
+      "decision": "pending",
+      "note": "Candidate addition retained for review; exact proposal text must be imported from its source before evaluation."
+    },
+    {
+      "id": "addition-109",
+      "change_type": "addition",
+      "proposed_principle_id": 109,
+      "status": "proposed",
+      "decision": "pending",
+      "note": "Candidate addition retained for review; exact proposal text must be imported from its source before evaluation."
+    },
+    {
+      "id": "addition-110",
+      "change_type": "addition",
+      "proposed_principle_id": 110,
+      "status": "proposed",
+      "decision": "pending",
+      "note": "Candidate addition retained for review; exact proposal text must be imported from its source before evaluation."
+    },
+    {
+      "id": "merge-101-into-47",
+      "change_type": "merge",
+      "source_id": 101,
+      "target_id": 47,
+      "status": "proposed",
+      "decision": "pending",
+      "note": "Proposed integration only. Neither source nor target principle is modified by this record."
+    },
+    {
+      "id": "merge-106-into-82",
+      "change_type": "merge",
+      "source_id": 106,
+      "target_id": 82,
+      "status": "proposed",
+      "decision": "pending",
+      "note": "Proposed integration only. Neither source nor target principle is modified by this record."
+    },
+    {
+      "id": "merge-111-into-67",
+      "change_type": "merge",
+      "source_id": 111,
+      "target_id": 67,
+      "status": "proposed",
+      "decision": "pending",
+      "note": "Proposed integration only. Neither source nor target principle is modified by this record."
+    },
+    {
+      "id": "merge-112-into-64",
+      "change_type": "merge",
+      "source_id": 112,
+      "target_id": 64,
+      "status": "proposed",
+      "decision": "pending",
+      "note": "Proposed integration only. Neither source nor target principle is modified by this record."
+    },
+    {
+      "id": "refinement-1",
+      "change_type": "revision",
+      "target_id": 1,
+      "status": "proposed",
+      "decision": "pending",
+      "note": "Proposed refinement; current and proposed wording must be imported from source before assessment."
+    },
+    {
+      "id": "refinement-8",
+      "change_type": "revision",
+      "target_id": 8,
+      "status": "proposed",
+      "decision": "pending",
+      "note": "Proposed refinement; current and proposed wording must be imported from source before assessment."
+    },
+    {
+      "id": "refinement-20",
+      "change_type": "revision",
+      "target_id": 20,
+      "status": "proposed",
+      "decision": "pending",
+      "note": "Proposed refinement; current and proposed wording must be imported from source before assessment."
+    },
+    {
+      "id": "refinement-36",
+      "change_type": "revision",
+      "target_id": 36,
+      "status": "proposed",
+      "decision": "pending",
+      "note": "Proposed refinement; current and proposed wording must be imported from source before assessment."
+    },
+    {
+      "id": "refinement-37",
+      "change_type": "revision",
+      "target_id": 37,
+      "status": "proposed",
+      "decision": "pending",
+      "note": "Proposed refinement; current and proposed wording must be imported from source before assessment."
+    },
+    {
+      "id": "refinement-42",
+      "change_type": "revision",
+      "target_id": 42,
+      "status": "proposed",
+      "decision": "pending",
+      "note": "Proposed refinement; current and proposed wording must be imported from source before assessment."
+    },
+    {
+      "id": "refinement-47",
+      "change_type": "revision",
+      "target_id": 47,
+      "status": "proposed",
+      "decision": "pending",
+      "note": "Proposed refinement; current and proposed wording must be imported from source before assessment."
+    },
+    {
+      "id": "refinement-64",
+      "change_type": "revision",
+      "target_id": 64,
+      "status": "proposed",
+      "decision": "pending",
+      "note": "Proposed refinement; current and proposed wording must be imported from source before assessment."
+    },
+    {
+      "id": "refinement-67",
+      "change_type": "revision",
+      "target_id": 67,
+      "status": "proposed",
+      "decision": "pending",
+      "note": "Proposed refinement; current and proposed wording must be imported from source before assessment."
+    },
+    {
+      "id": "refinement-82",
+      "change_type": "revision",
+      "target_id": 82,
+      "status": "proposed",
+      "decision": "pending",
+      "note": "Proposed refinement; current and proposed wording must be imported from source before assessment."
+    },
+    {
+      "id": "refinement-84",
+      "change_type": "revision",
+      "target_id": 84,
+      "status": "proposed",
+      "decision": "pending",
+      "note": "Proposed refinement; current and proposed wording must be imported from source before assessment."
+    }
+  ],
+  "rules": [
+    "No proposal is canonical until explicitly accepted.",
+    "Identifier gaps are intentional; do not renumber.",
+    "Do not infer missing proposal text.",
+    "Retain the original source and decision provenance."
+  ]
+}
